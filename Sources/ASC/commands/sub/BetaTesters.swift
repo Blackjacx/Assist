@@ -93,12 +93,16 @@ extension ASC.BetaTesters {
         @Option(name: .shortAndLong, parsing: .upToNextOption, help: "The group names to add the new beta tester to.")
         var groupNames: [String]
 
+        @Option(name: [.customShort("a", allowingJoined: false), .long], parsing: .upToNextOption, help: "The Apple app ID(s) that uniquely identify the app(s) the given groups belong to (e.g. -a \"12345678\" \"14324567\").")
+        var appIds: [String] = []
+
         func run() async throws {
             try await ASCService.addBetaTester(
                 email: email,
                 first: firstName,
                 last: lastName,
                 groupNames: groupNames,
+                appIds: appIds,
                 outputType: options.outputType,
             )
         }
