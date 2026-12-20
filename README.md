@@ -160,6 +160,9 @@ asc beta-testers add -e "john@doe.com" -n "John" -l "Doe" -g "group-name"
 # add beta tester to all groups matching all specified group names
 asc beta-testers add -e "john@doe.com" -n "John" -l "Doe" -g "group-name-1" -g "group-name-2"
 
+# add beta tester to groups matching `group-name` restricted to the given app ids
+asc beta-testers add -e "john@doe.com" -n "John" -l "Doe" -g "group-name" -a "12345678" "14324567"
+
 
 
 # delete beta tester from all groups found

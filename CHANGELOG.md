@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- [#22](https://github.com/Blackjacx/Assist/issues/22): Add app IDs option to beta-testers add command.
+
 ## [0.11.1] - 2026-07-21Z
 - [#106](https://github.com/Blackjacx/Assist/pull/106): Print keys subcommands as JSON - [@blackjacx](https://github.com/blackjacx).
 
